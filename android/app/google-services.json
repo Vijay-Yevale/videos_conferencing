@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "97495588651",
+    "project_id": "video-con-9bf22",
+    "storage_bucket": "video-con-9bf22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97495588651:android:7655cf531c9410450d2f6e",
+        "android_client_info": {
+          "package_name": "com.example.videos_con"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "97495588651-c8nkkui8ltk8coqo0tn45fk0sb2vmls4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.videos_con",
+            "certificate_hash": "bf755134a64770d005061bdf7671303733479bce"
+          }
+        },
+        {
+          "client_id": "97495588651-5jhuj3faojc89289fjgvovqe52pmnsct.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6oKkL8U8tqiktRhDe2ekwrTPsJN_czyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "97495588651-5jhuj3faojc89289fjgvovqe52pmnsct.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

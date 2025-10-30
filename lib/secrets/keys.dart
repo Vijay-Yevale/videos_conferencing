@@ -1,0 +1,2 @@
+const appId =925672288;
+const appSign='df5edcc6570f6b8226be9cbe52914b535e1a9c814a900484043d89b3cbbf8270';
